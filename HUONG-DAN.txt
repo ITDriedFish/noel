@@ -1,0 +1,12 @@
+CHRISTMAS — UNIVERSAL MUSIC PLAYER
+1. Giải nén toàn bộ thư mục, chạy index.html bằng VS Code Live Server. Internet cần cho hiệu ứng 3D và nguồn nhạc online.
+2. Bài MP3 có sẵn ở assets/audio/sai-gon-dau-co-lanh.mp3. Chỉ sử dụng/chia sẻ khi có quyền phù hợp.
+3. Để thay nhạc cho tất cả người nhận, mở noi-dung.js, sửa nhac.url thành URL của bài mới; để trống để dùng MP3 có sẵn. Mọi URL HTTP(S) trực tiếp truy cập được (MP3, WAV, OGG, M4A, AAC, FLAC...) đều có thể thử phát nếu trình duyệt hỗ trợ định dạng. Link không nhất thiết kết thúc .mp3. Dùng HTTPS nếu web chạy HTTPS.
+4. Giao diện người nhận chỉ còn phát/tạm dừng, nghe lại và âm lượng. Đổi nguồn nhạc trong noi-dung.js (nhac.url hoặc nhac.file); không có ô dán link hay chọn file trên giao diện.
+5. Khi mở quà, nhạc trực tiếp phát ngay ở âm lượng 40%, không tăng dần, lặp lại. Mỗi lần tải trang, mở quà, bắt đầu phát hoặc đổi bài đều đặt lại 40%; vẫn có thể chỉnh trong lúc nghe. Xem lại dừng nhạc, chờ mở quà. Có thể chỉnh âm lượng hoặc nghe trước bằng nút Phát nhạc.
+6. YouTube, Spotify, SoundCloud sử dụng trình phát nhúng chính thức. YouTube/SoundCloud thử phát khi mở quà, mức âm lượng 40% nếu API hỗ trợ; có thể cần bấm phát trong khung. Spotify cần bấm phát trong khung và có thể chỉ phát đoạn thử hoặc cần đăng nhập; không hỗ trợ chỉnh âm lượng từ thanh của website. Đóng bảng nhạc nhúng sẽ dừng nhạc, để khung hiển thị khi nghe. Nếu bị chặn nhúng, hãy mở nguồn gốc hoặc dùng file âm thanh được phép sử dụng. Link trang Zing MP3, NhacCuaTui và dịch vụ không có nguồn phát nhúng tương thích không tự biến thành MP3.
+7. Ảnh: thêm 1.jpg, 2.jpg, 3.jpg vào assets/photos. Lời chúc, tên người nhận và hiệu ứng vẫn chỉnh trong noi-dung.js.
+
+8. THE CHRISTMAS MIRACLE: bụi sao → ngôi sao vàng → trăng khuyết → bông tuyết pha lê → dải ngân hà → hộp quà ánh sáng → cây thông → pháo hoa. Mọi hình tự xoay, kéo trên màn hình để xoay thêm. Đồ trang trí hiện dần từ dưới lên, dây kim tuyến rồi quả châu và ngôi sao. Màn trình diễn khoảng 42 giây ở tốc độ 1; nút Điều kỳ diệu tạm khóa khi đang trình diễn để tránh chồng hiệu ứng. Không ngắt nhạc.
+
+Cập nhật bố cục: chữ Điều kỳ diệu, thông báo, hộp quà và thanh điều khiển nằm ở các hàng riêng, tự thích ứng theo kích thước màn hình.

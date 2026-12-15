@@ -1,0 +1,78 @@
+:root{--night:#07122b;--gold:#e8c98a;--green:#1fa774;--ruby:#c81e4a;--ivory:#fff6e4}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;overflow:hidden;background:var(--night);color:var(--ivory);font:500 18px "Cormorant Garamond",Georgia,serif}
+canvas#c{position:fixed;inset:0;touch-action:none}
+button,input,textarea{font:inherit;color:inherit;accent-color:var(--gold)}
+button{background:rgba(7,18,43,.6);border:1px solid rgba(232,201,138,.55);border-radius:99px;padding:6px 14px;cursor:pointer}
+button:hover,button:focus-visible{box-shadow:0 0 18px var(--gold)}
+#words{position:fixed;top:5%;left:3%;width:min(480px,94%);padding:18px 14px;text-align:center;pointer-events:none;color:#fff;font-weight:700;text-shadow:0 0 3px #000,0 2px 8px #000,0 0 22px rgba(0,0,0,.95);background:radial-gradient(ellipse at center,rgba(4,10,26,.82) 0,rgba(4,10,26,.55) 55%,transparent 78%)}
+h1{font:400 clamp(48px,8vw,92px)/1.3 "Great Vibes",cursive;color:#ffd98a;margin:0;clip-path:inset(0 100% 0 0)}
+h2{margin:0;font-style:italic;color:#ffe7a8;opacity:0}#lines p{margin:4px;opacity:0;font-size:20px}
+#open{position:fixed;left:50%;bottom:14%;translate:-50%;font-size:22px}
+#toast{position:fixed;left:50%;bottom:150px;translate:-50%;width:min(520px,90%);text-align:center;font-size:22px;text-shadow:0 0 10px #000,0 0 20px #000;opacity:0;pointer-events:none}
+#gifts{position:fixed;bottom:62px;left:0;right:0;display:flex;justify-content:center;gap:clamp(4px,2vw,26px)}
+#gifts button{border:0;background:none;padding:0;width:68px;font-size:15px;line-height:1.1}
+#gifts i{display:block;width:36px;height:32px;margin:10px auto 4px;position:relative;background:linear-gradient(90deg,transparent 42%,var(--gold) 42% 58%,transparent 58%),var(--c);box-shadow:0 0 14px var(--c)}
+#gifts i:before{content:"";position:absolute;left:9px;top:-9px;width:18px;height:9px;border:2px solid var(--gold);border-radius:50% 50% 0 0}
+#gifts .done i{filter:brightness(1.6)}#gifts .lock{opacity:.4}
+#tools{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom));left:0;right:0;display:flex;justify-content:center;gap:6px;font-size:15px;align-items:center}
+#tools input{width:70px;vertical-align:middle}
+#music{position:fixed;right:10px;top:10px;width:min(330px,94vw);padding:12px;border-radius:18px;background:rgba(7,18,43,.93);border:1px solid var(--gold);text-align:center}
+
+#disc{width:74px;height:74px;margin:0 auto 8px;border-radius:50%;background:radial-gradient(circle,var(--gold) 0 4px,var(--ruby) 5px 17px,transparent 18px),repeating-radial-gradient(circle,#111 0 3px,#2a2a33 4px)}
+#local audio{width:100%;margin-bottom:6px}#disc.spin{animation:s 3s linear infinite}@keyframes s{to{rotate:360deg}}
+#pop{position:fixed;inset:0;background:rgba(2,6,18,.7);display:grid;place-items:center;z-index:9}
+#sheet{width:min(560px,92vw);max-height:88vh;overflow:auto;padding:26px;text-align:center;background:linear-gradient(#10224a,#07122b);border:1px solid var(--gold);box-shadow:0 0 60px rgba(232,201,138,.3);font-size:22px}
+.letter{white-space:pre-line;background:var(--ivory);color:#3a1420;padding:22px;font-style:italic;text-align:left}
+figure{display:inline-block;margin:8px;padding:8px;background:var(--ivory);color:#222;width:150px;rotate:-3deg;font-size:16px}figure:nth-child(even){rotate:3deg}
+figure img{width:100%;aspect-ratio:1;object-fit:cover}
+textarea{width:100%;background:#0004;border:1px solid var(--gold);margin-bottom:10px;padding:8px}
+@media(max-aspect-ratio:1/1){#words{left:4%;width:92%;top:56px}#lines{font-size:16px}#tools label{font-size:0}}
+
+/* Christmas letter — decorative upgrade */
+:root{--gold:#eac78c;--ivory:#fff4df;--glass:rgba(9,20,38,.9)}
+body{font-family:"Cormorant Garamond",Georgia,serif}button,a,input{ -webkit-tap-highlight-color:transparent }button{transition:background .2s,box-shadow .2s,transform .2s}button:hover{background-color:rgba(200,164,100,.12)}
+.frame{position:fixed;inset:12px;border:1px solid rgba(234,199,140,.23);border-radius:16px;pointer-events:none;z-index:1;box-shadow:inset 0 0 70px #03091555}
+.frame:before,.frame:after{content:"";position:absolute;width:38px;height:38px;border-color:#eac78c99;border-style:solid}.frame:before{left:5px;top:5px;border-width:1px 0 0 1px;border-radius:12px 0 0 0}.frame:after{right:5px;bottom:5px;border-width:0 1px 1px 0;border-radius:0 0 12px 0}
+.garland{position:fixed;top:-4px;width:min(38vw,500px);height:112px;background:url('assets/decor/garland.svg') no-repeat top center/100% auto;pointer-events:none;z-index:2;filter:drop-shadow(0 0 9px #e7a44b38)}.garland-left{left:0}.garland-right{right:0;transform:scaleX(-1)}
+.season-mark{position:fixed;top:24px;left:50%;transform:translateX(-50%);font:600 10px/1.7 system-ui,sans-serif;letter-spacing:.28em;color:var(--gold);white-space:nowrap;text-align:center;pointer-events:none;z-index:2}.season-mark span{display:inline-block;width:20px;height:1px;background:#eac78c77;vertical-align:middle;margin:0 5px}.season-mark small{display:block;font-size:8px;color:#e9d8b7aa;letter-spacing:.21em}
+.intro{position:fixed;left:50%;transform:translateX(-50%);top:15%;text-align:center;width:min(92vw,520px);pointer-events:none;text-shadow:0 2px 24px #000}.intro-kicker{font:600 10px system-ui,sans-serif;letter-spacing:.32em;color:var(--gold)}.intro p{font-size:clamp(32px,5vw,60px);line-height:1;margin:12px 0;font-style:italic}.intro small{font-size:clamp(16px,2vw,20px);color:#d3dbea}
+#open{z-index:3;padding:12px 30px;background:linear-gradient(135deg,#f3dfb3,#caa466);color:#2c1d12;border:1px solid #ffe7b6;box-shadow:0 0 35px #efc36d38,0 8px 40px #0006;min-width:min(300px,86vw);line-height:1.1}#open span,#open small{display:block}#open span{font-size:25px;font-weight:700}#open small{font:500 10px/1.8 system-ui,sans-serif;letter-spacing:.07em;color:#654a2e;margin-top:4px}#open:hover{box-shadow:0 0 45px #efc36d99}
+#words{top:12%;left:3%;padding:16px 20px 24px}h1{font-size:clamp(45px,7vw,88px)}#lines p{line-height:1.2;color:#f8ebd8}
+#gifts{z-index:3;bottom:76px;gap:clamp(7px,2vw,20px);padding:8px 10px}#gifts button{width:80px;background:linear-gradient(150deg,#142d3fbb,#07122bd9);border:1px solid #cbaa7544;border-radius:13px;padding:6px 3px 8px;font-weight:700;min-height:75px;color:#ffedcf}#gifts button:hover{transform:translateY(-5px);border-color:#eac78c}#gifts i{border-radius:4px;box-shadow:0 4px 12px #0009,0 0 12px var(--c)}#gifts .done{border-color:#77ba90}#gifts .lock{opacity:.65}#toast{bottom:180px;z-index:4;background:radial-gradient(ellipse,#07122bd9,transparent 75%);padding:12px}
+#tools{z-index:4;bottom:calc(20px + env(safe-area-inset-bottom));gap:8px}#tools button{background:#101c31cc;border-color:#d5b77b66;padding:7px 13px;font-size:15px}#tools label{padding:5px 9px;border-radius:22px;background:#101c31cc;color:#f2ddb7}#tools button:hover{border-color:var(--gold)}.music-indicator{display:inline-block;width:7px;height:7px;border-radius:50%;background:#af9570;margin-right:3px}.playing .music-indicator{background:#8ce3b1;box-shadow:0 0 10px #8ce3b1}
+#music{z-index:6;right:24px;top:88px;width:min(350px,calc(100vw - 36px));padding:12px;background:linear-gradient(145deg,#152a40f5,#071022fa);border:1px solid #d3ad716e;border-radius:17px;box-shadow:0 14px 50px #0008;backdrop-filter:blur(12px);text-align:left}.music-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}#disc{flex:0 0 46px;width:46px;height:46px;margin:0;box-shadow:0 0 0 1px #d5b77b55;background:radial-gradient(circle,#eac78c 0 3px,#a13a4e 4px 10px,transparent 11px),repeating-radial-gradient(circle,#10121b 0 3px,#32323c 4px)}.track-info{flex:1;min-width:0}.track-info span,.track-info small,.track-info strong{display:block}.track-info span{font:600 8px system-ui,sans-serif;letter-spacing:.14em;color:var(--gold)}.track-info strong{font-size:21px;line-height:1.1}.track-info small{font-size:14px;color:#c6cdd9}#music-close{font:400 24px/1 system-ui,sans-serif;padding:3px 8px;border:0;background:transparent;color:#e6d7bc;align-self:flex-start}.music-actions{display:flex;align-items:center;gap:8px;margin-top:10px}.music-actions button,.music-actions a{font:500 11px system-ui,sans-serif;color:#f5e6ce}.music-actions button{padding:8px 10px}.music-actions a{margin-left:auto;text-decoration:none;white-space:nowrap}.music-actions a:hover{text-decoration:underline}#note{display:block;color:#bfc9da;font:400 11px/1.45 system-ui,sans-serif;margin-top:9px}
+#sheet{border-radius:15px;box-shadow:0 20px 80px #0009,0 0 40px #eac78c24}.letter{border-radius:3px;box-shadow:0 6px 20px #0005;line-height:1.45}.photo-placeholder{display:none}.no-photo .photo-placeholder{display:grid;place-content:center;aspect-ratio:1;background:linear-gradient(145deg,#dbc8a8,#f7ebd5);color:#705638;font-size:16px}.photo-placeholder small{font:10px/1.2 system-ui,sans-serif;padding:3px}.no-photo figcaption{margin-top:5px}
+@media(max-width:700px){.frame{inset:7px}.garland{width:36vw;top:1px}.season-mark{top:16px;font-size:8px;letter-spacing:.15em}.season-mark span{width:8px;margin:0 2px}.season-mark small{font-size:7px}.intro{top:16%}#words{top:9%;left:4%;width:92%;padding:4px 12px}#lines p{font-size:17px}#gifts{bottom:67px;gap:5px;padding:5px 9px}#gifts button{width:19%;max-width:72px;font-size:13px;min-height:65px}#gifts i{width:30px;height:27px}#tools{bottom:calc(15px + env(safe-area-inset-bottom));gap:4px}#tools button{font-size:12px;padding:7px 8px}#tools label{font-size:0;padding:4px}#tools input{width:49px}#music{top:auto;bottom:151px;right:12px;width:min(330px,calc(100vw - 24px));max-height:calc(100dvh - 165px);overflow-y:auto}#toast{bottom:152px;font-size:18px}#open{bottom:16%}}
+@media(prefers-reduced-motion:reduce){button{transition:none}#disc.spin{animation:none}}
+
+#local audio{display:block;width:100%;height:42px;margin:0}
+
+#music{max-height:90dvh;overflow:auto}
+
+.sound-row{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center;margin-top:12px;font:500 12px system-ui,sans-serif}.sound-row label{grid-column:1/-1;color:var(--gold)}.sound-row output{margin-left:5px;color:var(--ivory)}#music-volume{width:100%;min-width:0}
+
+/* Official embedded music players */
+#external-player{margin:8px 0;min-width:0}#external-player iframe{display:block;width:100%;min-width:200px;border:0;border-radius:9px;background:#08101c}#external-link{display:block;color:var(--gold);font:500 12px/1.4 system-ui,sans-serif;margin:8px 0;text-decoration:underline}#music-volume:disabled{opacity:.4}#music{max-height:calc(100dvh - 110px);overflow:auto}@media(max-width:700px){#music{max-height:calc(100dvh - 160px)}}
+
+/* Captions for the particle show; no obstruction over the main scene. */
+#miracle-caption{position:fixed;left:50%;bottom:135px;transform:translateX(-50%);width:min(90%,480px);text-align:center;pointer-events:none;color:#ffe1a1;text-shadow:0 2px 10px #000,0 0 18px #000;z-index:2}
+#miracle-caption span{display:block;font-size:clamp(13px,1.5vw,20px);font-weight:700;letter-spacing:.18em}
+#miracle-caption small{display:block;font-size:clamp(13px,1.4vw,18px);color:#fff6e4;font-style:italic;margin-top:3px}
+
+#miracle-replay{color:#ffe2a5;white-space:nowrap}
+@media(max-width:600px){#tools{flex-wrap:wrap;gap:4px}#tools button{padding:5px 8px;font-size:12px}}
+
+/* Responsive bottom dock: captions, gifts and controls use separate rows. */
+#bottom-dock{position:fixed;left:0;right:0;bottom:calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:12px;z-index:4;pointer-events:none;padding:0 12px}
+#bottom-dock #toast,#bottom-dock #miracle-caption,#bottom-dock #gifts,#bottom-dock #tools{position:relative;inset:auto;transform:none;translate:none;margin:0;flex-shrink:0;max-width:100%}
+#bottom-dock #toast{padding:6px 10px;line-height:1.2}
+#bottom-dock #miracle-caption{width:min(100%,480px);padding:7px 12px;line-height:1.25;background:radial-gradient(ellipse,rgba(7,18,43,.86),rgba(7,18,43,0) 78%)}
+#bottom-dock #gifts{width:100%;padding:0 8px 4px}
+#bottom-dock #tools{width:100%;flex-wrap:wrap}
+#bottom-dock #gifts button,#bottom-dock #tools button,#bottom-dock #tools label{pointer-events:auto}
+@media(max-width:700px){#bottom-dock{bottom:calc(15px + env(safe-area-inset-bottom));gap:10px;padding:0 8px}#bottom-dock #gifts{padding:0 2px 3px}#bottom-dock #miracle-caption{padding:5px 8px}#bottom-dock #tools{gap:4px}}
+@media(max-height:420px){#bottom-dock{gap:7px;bottom:calc(8px + env(safe-area-inset-bottom))}#bottom-dock #gifts button{min-height:56px}#bottom-dock #toast{font-size:15px;padding:2px 6px}#bottom-dock #miracle-caption{padding:3px 8px}}
+
+/* Compact music controls; the source is configured by the website owner. */
+.sound-row{grid-template-columns:1fr}.music-actions button{flex:1}#miracle-replay:disabled{opacity:.64;cursor:default;box-shadow:none}#miracle-caption{min-height:0}
